@@ -1,0 +1,15 @@
+{
+  "name": "debug-practice-order-system",
+  "version": "1.0.0",
+  "description": "Debugging practice full-stack project with intentional issues.",
+  "private": true,
+  "scripts": {
+    "start:backend": "npm run dev --prefix backend",
+    "start:frontend": "npm run dev --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend",
+    "bugdoc": "node scripts/generate-bug-doc.mjs"
+  },
+  "dependencies": {
+    "docx": "^9.5.1"
+  }
+}
